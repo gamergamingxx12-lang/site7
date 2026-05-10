@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>E-Ticaret</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="girisEkrani">
+  <h2>Kullanıcı Girişi</h2>
+  <input id="kadiInput" placeholder="Kullanıcı adı">
+  <input id="sifreInput" type="password" placeholder="Şifre">
+  <button onclick="girisYap()">Giriş Yap</button>
+
+  <h3>Kayıt Ol</h3>
+  <input id="ykadi" placeholder="Kullanıcı adı">
+  <input id="ysifre" type="password" placeholder="Şifre">
+  <input id="yemail" placeholder="Email">
+  <button onclick="kayitOl()">Kayıt Ol</button>
+
+  <hr>
+
+  <h2>Admin Girişi</h2>
+  <input id="adminKadi" placeholder="Admin adı">
+  <input id="adminSifre" type="password" placeholder="Şifre">
+  <button onclick="adminGiris()">Admin Giriş</button>
+</div>
+
+<div id="panel" style="display:none">
+
+  <h2>Ürünler</h2>
+  <div id="urunler"></div>
+
+  <h2>Sepet</h2>
+  <div id="sepet"></div>
+
+  <div id="adminPanel" style="display:none">
+    <h3>Ürün Ekle</h3>
+    <input id="urunAd" placeholder="Ad">
+    <input id="urunFiyat" placeholder="Fiyat">
+    <input id="urunResim" placeholder="Resim URL">
+    <button onclick="urunEkle()">Ekle</button>
+
+    <h3>Siparişler</h3>
+    <div id="siparisler"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

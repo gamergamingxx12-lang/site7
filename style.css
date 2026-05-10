@@ -1,0 +1,151 @@
+/* 🔥 GENEL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+
+  display: flex;
+  justify-content: center;
+}
+
+/* 🔥 ANA PANEL */
+#panel,
+#adminPanel {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+}
+
+/* 🔥 BAŞLIKLAR */
+h1, h2, h3 {
+  text-align: center;
+}
+
+/* 🔥 GİRİŞ EKRANI */
+#girisEkrani {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+  text-align: center;
+}
+
+#girisEkrani input,
+#girisEkrani button {
+  width: 250px;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+/* 🔥 ÜRÜNLER */
+#urunler {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.urun {
+  background: white;
+  width: 100%;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* ⭐ FOTO ARTIK TAM GÖRÜNÜR */
+.urun img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+/* 🔥 BUTON */
+.urun button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* 🔥 SEPET */
+#sepet {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.sepet-urun {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+}
+
+.sepet-urun img {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+}
+
+.sepet-urun button {
+  padding: 5px 10px;
+}
+
+/* 🔥 ADMIN ÜRÜNLER */
+#adminUrunler {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-urun {
+  background: white;
+  width: 100%;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* 🔥 ADMIN FORM */
+#adminPanel form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#adminPanel input {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#adminPanel button {
+  width: 90%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+/* 🔥 SİPARİŞLER */
+#siparisler,
+#adminSiparisler {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.admin-siparis {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
